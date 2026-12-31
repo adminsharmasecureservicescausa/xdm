@@ -38,12 +38,7 @@
 
 name: .NET Core Desktop
 
-on:
-  push:
-    branches: [ "wpf" ]
-  pull_request:
-    branches: [ "wpf" ]
-
+on: workflow_dispatch
 jobs:
 
   build:
